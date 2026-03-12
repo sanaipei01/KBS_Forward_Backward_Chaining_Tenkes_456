@@ -43,8 +43,3 @@ Starts from a goal query and works backwards through rules to check if the goal 
 python "forward_backward_chaining assignment.py"
 ```
 Runs 3 test cases automatically, then offers interactive mode.
-
----
-
-## Author
-**Tenkes — ID: ...456**
